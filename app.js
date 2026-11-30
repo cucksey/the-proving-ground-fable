@@ -81,7 +81,7 @@
     },
     media: {
       title: "Speaking and press enquiries",
-      intro: "Propose a vendor-neutral governance session or request accredited trade media access.",
+      intro: "Propose a practitioner fleet session or request accredited trade media access.",
       label: "Publication or session topic",
       email: "partners@theprovingground.au",
       subject: "The Proving Ground | 2027 speaker or media enquiry"
