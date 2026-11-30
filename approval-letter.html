@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Employer approval letter | The Proving Ground</title>
+  <style>
+    /* Self-contained: no fonts, images or scripts are requested. */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 16px 40px; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #17201a; background: #0d1511; }
+    .letter, .toolbar { max-width: 760px; margin-inline: auto; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .toolbar a, .toolbar button { display: inline-flex; align-items: center; min-height: 46px; min-width: 44px; padding: 9px 16px; border: 1px solid #cfa868; background: #cfa868; color: #10170f; font: 650 15px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer; }
+    .toolbar a { border-color: rgba(243, 239, 231, .58); background: transparent; color: #f3efe7; }
+    .toolbar :focus-visible { outline: 2px solid #f0cc83; outline-offset: 3px; }
+    .letter { background: #fffdf8; border-top: 3px solid #865c2f; padding: clamp(18px, 5vw, 48px); }
+    .letter-masthead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 16px; font-size: .84em; line-height: 1.4; }
+    .letter-masthead p { margin: 0; }
+    .letter-logo { display: block; width: 230px; max-width: 100%; height: auto; }
+    /* The split datum: a 3:2 stepped rule, as in the wordmark. */
+    .datum { position: relative; height: 15px; margin: 14px 0 18px; color: #865c2f; }
+    .datum::before, .datum::after { content: ""; position: absolute; height: 7px; border: 0 solid currentColor; }
+    .datum::before { top: 0; left: 0; width: calc(60% - 2px); border-bottom-width: 2px; border-right-width: 2px; }
+    .datum::after { top: 8px; left: 60%; right: 0; border-top-width: 2px; border-left-width: 2px; }
+    h1 { max-width: 30ch; margin: 0 0 16px; font: 500 clamp(25px, 4.4vw, 38px)/1.06 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; letter-spacing: -.012em; }
+    h2 { margin: 18px 0 6px; font: 700 .76em/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #6f5129; }
+    p, ul, dl { margin: 0 0 12px; }
+    dd { margin: 0; }
+    ul { padding-inline-start: 22px; }
+    .letter-schedule div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding-block: 7px; border-top: 1px solid #cfc7b7; }
+    .letter-schedule dd { white-space: nowrap; font-weight: 650; }
+    .letter-note { margin: 16px 0 0; padding-top: 10px; border-top: 1px solid #cfc7b7; font-size: .9em; }
+    @page { size: A4; margin: 14mm; }
+    @media print {
+      body { padding: 0; background: #fff; font-size: 11pt; }
+      .toolbar { display: none; }
+      .letter { max-width: none; margin: 0; padding: 0; border: 0; background: #fff; }
+      h1 { max-width: none; font-size: 21pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" id="print-letter">Print or save as PDF</button>
+    <a href="https://theprovingground.au/">Return to The Proving Ground</a>
+  </div>
+  <article class="letter" aria-labelledby="letter-title">
+    <header class="letter-masthead">
+      <div><svg class="letter-logo" xmlns="http://www.w3.org/2000/svg" width="720" height="142" viewBox="20 30 720 142" role="img" aria-labelledby="title">
+  <title id="title">The Proving Ground | Split datum</title>
+  <g fill="#18221B">
+    <path d="M29.517 33.797H24V31H38.237V33.797H32.72V49H29.517ZM48.322 31H51.525V38.271H59.941V31H63.144V49H59.941V41.017H51.525V49H48.322ZM75.11 31H87.034V33.797H78.314V38.373H86.576V41.068H78.314V46.153H87.492V49H75.11Z"/><path d="M28.121 105.416V131H20V68H29.201Q35.963 68 39.413 69.102Q42.898 70.203 45.547 73.264Q50.182 78.568 50.182 86.647Q50.182 95.297 45.233 100.357Q40.284 105.416 31.885 105.416ZM28.121 96.603H31.153Q42.341 96.603 42.341 86.525Q42.341 76.773 30.804 76.773H28.121ZM80.491 104.152 97.15 131H87.217L71.847 105.212H70.383V131H62.263V68H71.777Q82.442 68 87.182 72.692Q92.41 77.915 92.41 86.484Q92.41 93.176 89.134 97.99Q85.858 102.805 80.491 104.152ZM70.383 96.929H72.962Q84.499 96.929 84.499 86.606Q84.499 76.936 73.276 76.936H70.383ZM104.963 99.214Q104.963 85.913 113.292 76.365Q121.587 66.817 133.228 66.817Q144.73 66.817 152.955 76.446Q161.215 86.076 161.215 99.582Q161.215 113.169 152.92 122.635Q144.59 132.142 132.81 132.142Q122.389 132.142 114.094 123.696Q104.963 114.352 104.963 99.214ZM113.153 99.337Q113.153 109.782 119.148 116.515Q125.108 123.247 132.915 123.247Q141.384 123.247 147.204 116.392Q153.024 109.456 153.024 99.5Q153.024 89.422 147.274 82.608Q141.558 75.753 133.124 75.753Q124.724 75.753 118.939 82.608Q113.153 89.381 113.153 99.337ZM173.099 68 187.981 111.659 203.072 68H211.96L187.807 135.733L164.212 68ZM229.377 68V131H221.257V68ZM245.853 131V63.716L285.097 111.782V68H293.217V134.835L253.973 86.892V131ZM338.059 98.194H360.295V100.275Q360.295 107.375 358.866 112.843Q357.472 117.902 354.161 122.309Q346.668 132.183 335.097 132.183Q323.804 132.183 315.753 122.635Q307.702 113.047 307.702 99.622Q307.702 85.913 315.893 76.365Q324.083 66.776 335.829 66.776Q342.137 66.776 347.609 69.795Q352.837 72.815 357.89 79.588L352.105 86.076Q345.483 75.753 335.968 75.753Q327.429 75.753 321.643 82.648Q315.858 89.422 315.858 99.622Q315.858 110.15 322.306 116.964Q328.335 123.288 335.375 123.288Q341.37 123.288 346.145 118.555Q350.92 113.781 351.477 107.13H338.059ZM429.176 98.194H451.412V100.275Q451.412 107.375 449.983 112.843Q448.588 117.902 445.277 122.309Q437.784 132.183 426.213 132.183Q414.921 132.183 406.87 122.635Q398.819 113.047 398.819 99.622Q398.819 85.913 407.009 76.365Q415.2 66.776 426.945 66.776Q433.253 66.776 438.725 69.795Q443.953 72.815 449.007 79.588L443.221 86.076Q436.599 75.753 427.084 75.753Q418.545 75.753 412.76 82.648Q406.974 89.422 406.974 99.622Q406.974 110.15 413.422 116.964Q419.452 123.288 426.492 123.288Q432.487 123.288 437.261 118.555Q442.036 113.781 442.594 107.13H429.176ZM483.567 104.152 500.226 131H490.293L474.923 105.212H473.46V131H465.339V68H474.854Q485.519 68 490.259 72.692Q495.487 77.915 495.487 86.484Q495.487 93.176 492.21 97.99Q488.934 102.805 483.567 104.152ZM473.46 96.929H476.039Q487.575 96.929 487.575 86.606Q487.575 76.936 476.352 76.936H473.46ZM508.039 99.214Q508.039 85.913 516.369 76.365Q524.664 66.817 536.305 66.817Q547.806 66.817 556.031 76.446Q564.291 86.076 564.291 99.582Q564.291 113.169 555.996 122.635Q547.666 132.142 535.886 132.142Q525.465 132.142 517.17 123.696Q508.039 114.352 508.039 99.214ZM516.229 99.337Q516.229 109.782 522.224 116.515Q528.184 123.247 535.991 123.247Q544.46 123.247 550.28 116.392Q556.101 109.456 556.101 99.5Q556.101 89.422 550.35 82.608Q544.634 75.753 536.2 75.753Q527.8 75.753 522.015 82.608Q516.229 89.381 516.229 99.337ZM586.083 68V105.947Q586.083 114.067 588.348 117.821Q591.729 123.247 597.863 123.247Q604.032 123.247 607.413 117.821Q609.678 114.189 609.678 105.947V68H617.799V108.558Q617.799 118.514 612.501 124.961Q606.542 132.142 597.863 132.142Q589.185 132.142 583.26 124.961Q577.962 118.514 577.962 108.558V68ZM634.581 131V63.716L673.825 111.782V68H681.946V134.835L642.702 86.892V131ZM698.386 131V68H709.678Q717.799 68 722.504 69.877Q727.558 71.713 731.67 76.12Q740 85.015 740 99.5Q740 114.026 731.322 123.003Q726.965 127.491 722.19 129.245Q717.729 131 709.539 131ZM706.507 122.064H710.166Q715.638 122.064 719.263 120.718Q722.887 119.29 725.815 116.188Q731.81 109.782 731.81 99.5Q731.81 89.136 725.885 82.689Q720.552 76.936 710.166 76.936H706.507Z"/><path d="M20 151H440v-9h4v13H20ZM452 157H740v4H452v9h-4v-13Z" fill="#865C2F"/>
+  </g>
+</svg></div>
+      <p>Gold Coast, Queensland<br />Planned for August 2027</p>
+    </header>
+    <div class="datum" aria-hidden="true"></div>
+    <h1 id="letter-title">Employer approval and CPD request</h1>
+    <p><strong>To</strong> [Manager or delegate approver]<br /><strong>From</strong> [Name and role]</p>
+    <p>I’m seeking approval to attend The Proving Ground, a two-day fleet leadership and vehicle evaluation summit planned for the Gold Coast in August 2027.</p>
+    <p>The proposed vendor-neutral programme offers up to 16 hours of continuing professional development. A certificate of attendance will record the eligible contact hours I actually attend. I’ll check eligibility under my professional body’s rules.</p>
+    <h2>Proposed programme</h2>
+    <dl class="letter-schedule">
+    <div><dt>Day 1 · Governance, safety and technical clinics</dt><dd>8.5 hrs</dd></div>
+    <div><dt>Day 2 · Procurement, road evaluation and business cases</dt><dd>7.5 hrs</dd></div>
+    </dl>
+    <p>The governance sessions cover AASB S2 climate disclosures for applicable reporting entities. They also cover the 2026 Safety Management System standard under the Heavy Vehicle National Law (HVNL) for operators accredited under the new Heavy Vehicle Accreditation scheme.</p>
+    <h2>What I plan to bring back</h2>
+    <ul>
+    <li>A scored shortlist for our next fleet replacement cycle.</li>
+    <li>A comparison of operating costs, safety and fit for work.</li>
+    <li>A record of eligible contact hours attended.</li>
+    </ul>
+    <p class="letter-note">Dates, venue, track, ticket price and professional endorsements are pending. The proposed core pass covers the two-day technical programme. Optional partner consultations, meals and hospitality are excluded from CPD contact hours.</p>
+  </article>
+  <script>
+    document.getElementById("print-letter").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
