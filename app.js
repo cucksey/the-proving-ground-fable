@@ -67,22 +67,22 @@
   const modes = {
     partner: {
       title: "Request partner prospectus",
-      intro: "The 2027 prospectus will be available as partner allocations are finalised. You can prepare an email request here.",
+      intro: "Receive the 2027 Partner Prospectus, founding tier availability and vehicle staging brief.",
       label: "Partner category",
       email: "partners@theprovingground.au",
       subject: "The Proving Ground | 2027 partner prospectus request"
     },
     delegate: {
       title: "Register fleet buyer interest",
-      intro: "Express interest in the proposed programme. Registration opens once dates and venue are confirmed.",
+      intro: "Join the priority list for verified corporate, utility and public-sector fleet leaders ahead of 2027 registration.",
       label: "Approximate fleet size and mix",
       email: "delegates@theprovingground.au",
       subject: "The Proving Ground | 2027 fleet buyer interest"
     },
     media: {
       title: "Speaking and press enquiries",
-      intro: "Suggest an education session or enquire about media access to the proposed summit.",
-      label: "Publication or proposed session",
+      intro: "Propose a vendor-neutral governance session or request accredited trade media access.",
+      label: "Publication or session topic",
       email: "partners@theprovingground.au",
       subject: "The Proving Ground | 2027 speaker or media enquiry"
     }
