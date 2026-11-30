@@ -73,11 +73,11 @@
       subject: "The Proving Ground | 2027 partner prospectus request"
     },
     delegate: {
-      title: "Register fleet buyer interest",
-      intro: "Join the priority list for verified corporate, utility and public-sector fleet leaders ahead of 2027 registration.",
+      title: "Register to attend",
+      intro: "Join the priority list for corporate, utility and public-sector fleet leaders ahead of 2027 delegate registration.",
       label: "Approximate fleet size and mix",
       email: "delegates@theprovingground.au",
-      subject: "The Proving Ground | 2027 fleet buyer interest"
+      subject: "The Proving Ground | 2027 delegate registration interest"
     },
     media: {
       title: "Speaking and press enquiries",
